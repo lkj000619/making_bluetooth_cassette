@@ -1,0 +1,2 @@
+# Empty dependencies file for cassette_adapter.elf.
+# This may be replaced when dependencies are built.

@@ -1,0 +1,11 @@
+file(REMOVE_RECURSE
+  "config/sdkconfig.h"
+  "config/sdkconfig.cmake"
+  "bootloader/bootloader.elf"
+  "bootloader/bootloader.bin"
+  "bootloader/bootloader.map"
+  "cassette_adapter.bin"
+  "flash_project_args"
+  "cassette_adapter.map"
+  "project_elf_src_esp32.c"
+)
